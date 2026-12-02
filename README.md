@@ -69,7 +69,7 @@ The raw documents are not committed. `scripts/download_data.py` downloads them i
 
 ```bash
 git clone https://github.com/Sahar-Elgebaly/rag-assistant-app-iti.git
-cd rag-assistant-app
+cd rag-assistant-app-iti
 python -m venv .venv
 .venv\Scripts\activate          # Windows
 # source .venv/bin/activate     # macOS / Linux
@@ -187,7 +187,7 @@ Updated automatically by the notebook. The first run is kept in [docs/evaluation
 - Corpus: 36 documents, 471 chunks
 - Retrieval hit rate@6: **1.00**, MRR: **0.90** (12 answerable questions)
 - Passage-level evidence recall@6: **1.00**
-- Answers judged correct: **14/15** with `llama3.2:3b` (15 manually reviewed, the rest automatic)
+- Answers judged correct: **14/15** with `llama3.2:3b`
 
 | # | question | retrieved source (top 1) | context relevant | answer | correct? |
 |---|---|---|---|---|---|
