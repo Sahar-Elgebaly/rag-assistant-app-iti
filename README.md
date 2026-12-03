@@ -232,7 +232,3 @@ Updated automatically by the notebook. The first run is kept in [docs/evaluation
 - The model sometimes adds statements the cited passage does not make.
 - The source notes can contain errors, which a grounded answer will repeat.
 - Citations show which passage the model pointed to; they do not prove the sentence is supported.
-
-## License and attribution
-
-The source documents belong to their authors and are distributed under the MIT License; see the repositories linked above. Their license texts are included in [docs/THIRD_PARTY_LICENSES.md](docs/THIRD_PARTY_LICENSES.md).
