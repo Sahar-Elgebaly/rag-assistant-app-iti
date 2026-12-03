@@ -224,10 +224,6 @@ Updated automatically by the notebook. The first run is kept in [docs/evaluation
 ---
 ![API documentation](docs/screenshots/swagger.png)
 
-## Demo video
-
-[Watch the demo video](https://drive.google.com/file/d/1U46IdZDMHn-DuwjQ-hp-nlh_2ZXQmxRe/view?usp=sharing)
-
 ## Limitations
 
 - Equations and tables in the PDFs are flattened by text extraction, so formulas may be garbled.
