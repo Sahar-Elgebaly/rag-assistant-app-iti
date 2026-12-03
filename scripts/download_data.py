@@ -1,7 +1,3 @@
-"""Download the source corpus into data/raw/ at pinned commits (requires git).
-
-Usage:  python scripts/download_data.py
-"""
 import shutil
 import subprocess
 import tempfile
